@@ -130,3 +130,4 @@ Student Code + Error Log
 | **Jailbreak Resilience** | `detectJailbreakIntent()` + escalated refusal prompt + interactive `"Test Jailbreak"` chip |
 | **Evaluator UX** | 3 instant sample bug loaders, line-numbered editor, 3-level stepper, accessible split-screen layout |
 | **Repo Hygiene** | `.gitignore` excludes `node_modules/`, `.next/`, `.env*`, build outputs; `.env.example` included |
+# debug-ai
